@@ -1,0 +1,25 @@
+# Dependencies
+node_modules
+
+# Local and private configuration
+.claude/settings.local.json
+settings.local.json
+*.local.json
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials*
+
+# Local tooling and generated files
+todos.md
+.DS_Store
+*.log
+npm-debug.log*
+dist/
+coverage/

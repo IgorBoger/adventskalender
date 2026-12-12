@@ -1,0 +1,77 @@
+{
+	"sandbox": {
+		"enabled": true,
+		"failIfUnavailable": false,
+		"autoAllowBashIfSandboxed": true,
+		"allowUnsandboxedCommands": false,
+		"network": {
+			"allowedDomains": [
+				"openrouter.ai",
+				"*.openrouter.ai",
+				"registry.npmjs.org",
+				"*.npmjs.org",
+				"github.com",
+				"*.github.com",
+				"*.githubusercontent.com",
+				"*.context7.com",
+				"localhost",
+				"pypi.org",
+				"*.pypi.org",
+				"files.pythonhosted.org",
+				"*.pythonhosted.org",
+				"python.org",
+				"*.python.org",
+				"djangoproject.com",
+				"*.djangoproject.com",
+				"*.readthedocs.io",
+				"astral.sh",
+				"*.astral.sh"
+			],
+			"allowUnixSockets": [],
+			"allowAllUnixSockets": false,
+			"allowLocalBinding": true
+		},
+		"filesystem": {
+			"allowWrite": ["/tmp", "~/.npm", "~/.cache/pip", "~/.cache/uv"],
+			"denyRead": ["~/.ssh", "~/.aws", "~/.config/gh", "~/.gnupg"]
+		},
+		"enableWeakerNestedSandbox": false
+	},
+	"permissions": {
+		"allow": [
+			"Read(**)",
+			"Grep(**)",
+			"Glob(**)",
+			"Bash(git status)",
+			"Bash(git diff *)",
+			"Bash(git log *)",
+			"Bash(npm run *)",
+			"Bash(npm test *)"
+		],
+		"ask": [
+			"Bash(git push *)",
+			"Bash(git merge *)",
+			"Bash(npm install *)",
+			"Bash(npm uninstall *)",
+			"Bash(pip install *)",
+			"Bash(pip uninstall *)",
+			"Bash(uv add *)",
+			"Bash(uv remove *)"
+		],
+		"deny": [
+			"Bash(git push --force *)",
+			"Bash(git push -f *)",
+			"Bash(git reset --hard *)",
+			"Bash(git clean -f *)",
+			"Bash(git checkout -- *)",
+			"Bash(git commit --no-verify *)",
+			"Bash(git branch -D *)",
+			"Bash(rm -rf *)",
+			"Read(./.env)",
+			"Read(./.env.*)",
+			"Read(**/*.local.json)",
+			"Read(**/secrets/**)",
+			"Read(**/credentials*)"
+		]
+	}
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ein weihnachtlicher Adventskalender mit 24 Türchen, Rätseln und kleinen Belohnungen.">
+  <meta name="theme-color" content="#061a16">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" sizes="any">
+  <title>Weihnachtskalender</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="snow" id="snow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="brand">
+      <p class="brand__kicker">24 Türchen bis Heiligabend</p>
+      <h1 class="brand__title">
+        <span class="brand__star" aria-hidden="true">✦</span>
+        Weihnachtskalender
+        <span class="brand__star" aria-hidden="true">✦</span>
+      </h1>
+    </div>
+    <button type="button" class="button button--ghost" id="reset-button">Neu starten</button>
+  </header>
+
+  <p class="notice" id="storage-notice" hidden>
+    Fortschritt kann in diesem Browser nicht dauerhaft gespeichert werden. Das Spiel funktioniert trotzdem —
+    beim Neuladen startest du jedoch von vorn.
+  </p>
+
+  <main id="main-content">
+    <section class="calendar" aria-labelledby="calendar-heading">
+      <h2 class="sr-only" id="calendar-heading">Adventskalender mit 24 Türchen</h2>
+      <p class="calendar__hint" id="calendar-hint">Löse ein Türchen, um das nächste zu öffnen.</p>
+      <div class="calendar__grid" id="calendar-grid"></div>
+    </section>
+  </main>
+
+  <dialog class="dialog" id="task-dialog" aria-labelledby="task-title">
+    <div class="dialog__content" id="task-content"></div>
+    <div class="sr-only" id="task-live" aria-live="polite" aria-atomic="true"></div>
+  </dialog>
+
+  <dialog class="dialog dialog--compact" id="reset-dialog" aria-labelledby="reset-title" aria-describedby="reset-description">
+    <div class="dialog__content">
+      <h2 class="dialog__title" id="reset-title">Wirklich neu starten?</h2>
+      <p class="dialog__text" id="reset-description">
+        Dein gesamter Fortschritt geht verloren. Die Türchen werden neu gemischt.
+      </p>
+      <div class="dialog__actions">
+        <button type="button" class="button button--ghost" id="reset-cancel">Abbrechen</button>
+        <button type="button" class="button button--primary" id="reset-confirm">Ja, neu starten</button>
+      </div>
+    </div>
+    <div class="sr-only" id="reset-live" aria-live="polite" aria-atomic="true"></div>
+  </dialog>
+
+  <div class="sr-only" id="live-region" aria-live="polite" aria-atomic="true"></div>
+
+  <noscript>
+    <p class="notice">Dieser Adventskalender benötigt JavaScript, damit sich die Türchen öffnen lassen.</p>
+  </noscript>
+
+  <script src="data/questions.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

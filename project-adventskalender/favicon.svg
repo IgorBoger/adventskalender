@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Weihnachtsbaum">
+  <rect width="64" height="64" rx="14" fill="#0a211d"/>
+  <circle cx="32" cy="30" r="27" fill="#0f332c" opacity="0.55"/>
+  <path d="M32 10 L42 27 L36 27 L48 44 L16 44 L28 27 L22 27 Z" fill="#2f8563"/>
+  <rect x="29" y="44" width="6" height="10" rx="2" fill="#5a3a22"/>
+  <path d="M32 4 L34.2 8.8 L39.4 9.5 L35.5 13.2 L36.4 18.4 L32 15.8 L27.6 18.4 L28.5 13.2 L24.6 9.5 L29.8 8.8 Z" fill="#f2c86b"/>
+  <circle cx="26" cy="30" r="2" fill="#f2c86b"/>
+  <circle cx="38" cy="34" r="2" fill="#b5453c"/>
+  <circle cx="32" cy="39" r="1.8" fill="#f7edda"/>
+  <circle cx="24" cy="41" r="1.6" fill="#f2c86b"/>
+  <circle cx="40" cy="42" r="1.6" fill="#f2c86b"/>
+</svg>
